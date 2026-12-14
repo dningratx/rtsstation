@@ -1,14 +1,14 @@
 {
-    "version":  "2.3.0",
+    "version":  "2.3.1",
     "protocolVersion":  4,
     "channel":  "Stable",
-    "releaseDateUtc":  "2026-12-14T06:21:33Z",
+    "releaseDateUtc":  "2026-12-14T07:13:43Z",
     "installerFile":  "RTS-STATION-Setup-x64.exe",
     "installerUrl":  "https://github.com/dningratx/rtsstation/raw/main/RTS-STATION-Setup-x64.exe",
-    "installerSha256":  "e924c827ad3b574e2f74fd464a5017b9af2bc949a5a8ef46d54540e1ef99260d",
-    "installerSizeBytes":  169564719,
+    "installerSha256":  "ee33deaa577a1cd12f3b87defccf66efa608b41ece371dc26effd70c631d85a7",
+    "installerSizeBytes":  169565635,
     "minimumWindowsVersion":  "10.0.17763",
     "isMandatory":  false,
-    "releaseNotes":  "RTS STATION v2.3.0: Auto-update support, hardened security, upgrade safety, disaster recovery, and multi-room venue operations.",
-    "summary":  "RTS STATION v2.3.0: Auto-update support, hardened security, upgrade safety, disaster recovery, and multi-room venue operations."
+    "releaseNotes":  "RTS STATION v2.3.1: Auto-update support, hardened security, upgrade safety, disaster recovery, and multi-room venue operations.",
+    "summary":  "RTS STATION v2.3.1: Auto-update support, hardened security, upgrade safety, disaster recovery, and multi-room venue operations."
 }
